@@ -1,0 +1,27 @@
+{
+  "base_pages": 46,
+  "pages": 66,
+  "titles": [
+    "Scope, selection criterion and signal acceptance",
+    "Definitions, validity and remaining computation",
+    "Low SR | latest validation inventory",
+    "Middle SR | latest validation inventory",
+    "High SR | latest validation inventory",
+    "SR-only limits across all three regions",
+    "4-5 GeV strategy comparison",
+    "Self-closure | Bias at zero injection",
+    "Self-closure | Bias at expected injection",
+    "Self-closure | Non-exclusion at expected injection",
+    "Self-closure | Saturated GoF",
+    "Self-closure | Result completeness",
+    "Self-closure | Inclusive metric distributions",
+    "Self-closure | Pooled normalized toy residuals",
+    "SM-tail stress test | Bias at zero injection",
+    "SM-tail stress test | Bias at expected injection",
+    "SM-tail stress test | Non-exclusion at expected injection",
+    "SM-tail stress test | Result completeness",
+    "SM-tail stress test | Inclusive metric distributions",
+    "SM-tail stress test | Pooled normalized toy residuals"
+  ],
+  "summary_sha256": "7f58e608ab68b842f0bdea6d257734590d14d61c71b1f4640b38f0ad5d21fecc"
+}
