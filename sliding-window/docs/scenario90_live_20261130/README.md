@@ -1,3 +1,11 @@
+# Provenance correction — 1 December 2026
+
+The 90% toy shell launchers retained absolute paths to the 95% campaigns. Completed DAG nodes therefore do not establish 90% bias, GoF, coverage or SM-tail closure results. The saved new-seed outputs are located in the 95% directories. They are preserved, but excluded from the original 95% summaries (seed < 280000000). The 90% limit workspaces/results are separate and all 69 pairs are available; numerical warnings still require assessment.
+
+The remote launchers have been corrected without submitting replacement toys in this documentation update. The old automatic document updater is disabled to prevent misleading publication. Use `partial_dashboard_audited_20261201.py` and `update_doc_audited.py` for the corrected appendix. The appendix supersedes historical plot snapshots earlier in the note.
+
+## Historical setup (superseded where inconsistent with the audit above)
+
 # Live 90% window scenario
 
 The analysis note preserves pages 1-68 and replaces the following 90% window scenario on every refresh. The checked-in PDF is a dated snapshot; CERNBox hosts the live PDF.
